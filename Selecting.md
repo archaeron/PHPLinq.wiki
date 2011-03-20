@@ -1,5 +1,8 @@
 [[sample data]]
 
+```php
+<?php
+
 $query = new PHPQuery();
 
 $query->from($sample_data);
@@ -26,3 +29,6 @@ array(2) {
   ["name"]=>
   string(8) "computer"
 }
+
+?>
+```
