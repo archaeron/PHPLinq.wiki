@@ -1,4 +1,6 @@
 ```php
+<?php
+
 $sample_data = array
 (
     array
@@ -26,4 +28,6 @@ $sample_data = array
         'name' => 'computer'
     ),
 );
+
+?>
 ```
